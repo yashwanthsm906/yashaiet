@@ -19,6 +19,6 @@ Mijar, Moodbidri, Karnataka, India.
 - Artificial Intelligence and Machine Learning
 - Git and GitHub
 
-## Personal Goals
+## Goals
 
 To continuously improve my technical knowledge, build meaningful projects, explore emerging technologies, and develop strong problem-solving skills.
